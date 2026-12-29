@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-28T18:52:55.484060+00:00",
+  "generated_at": "2026-12-29T02:18:06.663817+00:00",
   "symbol": "BTCUSDT",
   "interval": "60m",
   "data_source": "CoinGecko (pseudo-OHLC, resampled from price points)",
-  "latest_candle_time": "2026-12-28T18:00:00+00:00",
-  "latest_close_price": 48459.76540419064,
+  "latest_candle_time": "2026-12-29T02:00:00+00:00",
+  "latest_close_price": 48723.28748245644,
   "prediction": "down",
-  "probability_up": 0.1667,
-  "confidence_pct": 66.66,
+  "probability_up": 0.3597,
+  "confidence_pct": 28.05,
   "model_type": "lightgbm",
-  "walk_forward_accuracy": 0.4642,
+  "walk_forward_accuracy": 0.4868,
   "walk_forward_folds": [
     0.4151,
-    0.3774,
-    0.4151,
-    0.6038,
-    0.5094
+    0.4906,
+    0.434,
+    0.5094,
+    0.5849
   ],
-  "rows_used": 671,
+  "rows_used": 672,
   "disclaimer": "Ye sirf educational/portfolio project hai. Out-of-sample accuracy coin-flip (50%) ke kareeb hai. Fees ke baad shayad profitable na ho. Real money trading ke liye use na karein."
 }
